@@ -1,4 +1,4 @@
-# [MaryamSadat RazaviTaheri]
+# MaryamSadat RazaviTaheri
 
 Computer Engineering graduate with a strong background in NLP and Computer Architecture. Passionate about designing robust embedded systems and leveraging AI to develop innovative solutions for education and child development.
 
@@ -47,5 +47,5 @@ Computer Engineering graduate with a strong background in NLP and Computer Archi
 
 ## Technical Skills
 
-*   **Languages:** Python, C++
+*   **Languages:** Python, C++, JavaScript, React, Angular
 *   **Domains:** NLP, Machine Learning, Computer Architecture, Embedded Systems, IoT, Docker
